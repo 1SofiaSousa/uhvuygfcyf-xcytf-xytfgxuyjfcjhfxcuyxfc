@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+
+    /* Opcoes basicas*/
+
+    "target": "es2020",
+    "module": "commonjs",
+     "rootDir": "./src",
+     "outDir": ".dist/",
+     "strict": true,
+
+     // opcoes de caminha para resolucao de modulos
+     "baseUrl": "./src",
+
+     //outras opcoes ncessarias
+     "esModuleInterop": true,
+     "skipLibCheck": true,
+     "forceConsistentCasingInFileNames": true,
+     "moduleResolution": "node"
+  },
+
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
